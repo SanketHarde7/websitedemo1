@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahilyanagar Decorators | Birthday, Balloon and Theme Décor in Ahilyanagar</title>
+<meta name="description" content="Birthday decoration, balloon arches, theme backdrops and event décor in Ahilyanagar, Maharashtra. Message us on WhatsApp to plan your celebration.">
+<meta name="theme-color" content="#FFF6EC">
+<meta property="og:title" content="Ahilyanagar Decorators">
+<meta property="og:description" content="Birthday, balloon and theme décor in Ahilyanagar, Maharashtra.">
+<meta property="og:image" content="images/safari.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFF6EC; --paper:#FFFFFF; --ink:#2A1B3D; --muted:#6B5C7B;
+  --pink:#FF5C8A; --purple:#8E5CF5; --sky:#2FB4EE; --gold:#F5B82E; --mint:#3CCF9B;
+  --line:#EADFD2; --wa:#25D366; --wa-d:#128C4A;
+  --r:22px; --shadow:0 18px 40px -18px rgba(42,27,61,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Outfit',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--pink)}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+section{padding:72px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--purple)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--purple);border-radius:2px}
+.sec-head{max-width:620px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.9rem,5vw,2.9rem);margin:10px 0 12px}
+.sec-head p{color:var(--muted)}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px;border-radius:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn-wa{background:var(--wa);color:#073B1C;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}
+.btn-wa:hover{background:#2be06d}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,246,236,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;font-size:1.05rem;line-height:1.1}
+.brand svg{width:30px;height:36px;flex:none}
+.brand small{display:block;font-family:'Outfit',sans-serif;font-weight:500;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+nav ul{display:none;list-style:none;gap:28px;font-weight:500}
+nav a:hover{color:var(--pink)}
+.nav .btn{padding:10px 18px;font-size:.92rem}
+@media(min-width:860px){nav ul{display:flex}}
+
+/* hero */
+.hero{padding:40px 0 72px;position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,9vw,4.6rem);margin:16px 0 18px}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:480px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-note{margin-top:22px;font-size:.92rem;color:var(--muted);display:flex;align-items:center;gap:8px}
+.hero-note i{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(60,207,155,.25)}
+.collage{position:relative;max-width:480px;margin:0 auto;width:100%;padding:0 0 40px}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:4/5;border:6px solid #fff;box-shadow:var(--shadow);background:#eee}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.disc{position:absolute;width:38%;aspect-ratio:1;border-radius:50%;border:5px solid #fff;overflow:hidden;box-shadow:var(--shadow);left:-4%;bottom:0;background:#eee}
+.disc img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.sticker{position:absolute;right:-2%;top:44%;background:var(--gold);color:var(--ink);font-weight:600;font-size:.8rem;text-align:center;line-height:1.2;padding:14px;border-radius:50%;width:92px;height:92px;display:grid;place-items:center;transform:rotate(12deg);box-shadow:var(--shadow)}
+.float{position:absolute;pointer-events:none;animation:bob 6s ease-in-out infinite}
+.float svg{width:100%;height:auto}
+.f1{width:46px;left:2%;top:6%;animation-delay:-1s}
+.f2{width:34px;right:6%;top:2%;animation-delay:-3s}
+.f3{width:40px;left:46%;bottom:2%;animation-delay:-2s}
+.f4{width:30px;right:-1%;bottom:22%;animation-delay:-4s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:56px}.hero{padding:64px 0 96px}}
+
+/* marquee */
+.marquee{background:var(--ink);color:#fff;padding:16px 0;overflow:hidden;white-space:nowrap}
+.marquee div{display:inline-flex;gap:34px;animation:slide 28s linear infinite;padding-left:34px}
+.marquee span{font-family:'Fraunces',serif;font-size:1.15rem;display:inline-flex;align-items:center;gap:34px}
+.marquee span::after{content:"✦";color:var(--gold);font-size:.9rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* gallery */
+.gallery{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.shot{position:relative;border-radius:var(--r);overflow:hidden;border:0;padding:0;cursor:zoom-in;background:#eee;aspect-ratio:3/4;display:block;width:100%;font:inherit;text-align:left}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption,.shot .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;color:#fff;font-weight:500;font-size:.92rem;background:linear-gradient(transparent,rgba(30,15,45,.85))}
+.shot .cap b{display:block;font-family:'Fraunces',serif;font-size:1.05rem}
+.g1 img{object-position:50% 100%}
+.s-black img{object-position:38% 50%}
+.s-pillars img{object-position:50% 70%}
+@media(max-width:859px){
+  .shot .cap{font-size:0;padding:26px 10px 10px}
+  .shot .cap b{font-size:.95rem;line-height:1.2}
+  .brand{font-size:.95rem}
+  .brand small{display:none}
+  .nav .btn{padding:9px 14px;font-size:.88rem}
+}
+@media(min-width:860px){
+  .gallery{grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+  .shot{aspect-ratio:auto}
+  .g1{grid-column:span 5;grid-row:span 3}
+  .g2{grid-column:span 4;grid-row:span 3}
+  .g3{grid-column:span 3;grid-row:span 3}
+  .g4{grid-column:span 12;grid-row:span 2}
+  .g4 img{object-position:50% 60%}
+}
+
+/* services */
+.services{background:var(--paper);border-block:1px solid var(--line)}
+.cards{display:grid;gap:16px;grid-template-columns:1fr}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;gap:16px;align-items:flex-start;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.dot{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:700;color:#fff;font-size:1.05rem}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.96rem}
+@media(min-width:620px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.cards{grid-template-columns:repeat(3,1fr)}}
+
+/* steps */
+.steps{display:grid;gap:20px;counter-reset:s}
+.step{position:relative;padding:28px 24px 24px;border-radius:var(--r);background:var(--paper);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:24px;width:38px;height:38px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:700}
+.step:nth-child(2)::before{background:var(--purple)}
+.step:nth-child(3)::before{background:var(--sky)}
+.step h3{font-size:1.2rem;margin-bottom:6px}
+.step p{color:var(--muted)}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr);gap:24px}}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#2A1B3D,#4A2A78);color:#fff;border-radius:34px;padding:36px 22px;position:relative;overflow:hidden}
+.contact-grid{display:grid;gap:32px;position:relative;z-index:1}
+.contact h2{font-size:clamp(1.9rem,5vw,2.8rem);margin:10px 0 14px}
+.contact h2 em{color:var(--gold)}
+.contact .eyebrow{color:var(--gold)}.contact .eyebrow::before{background:var(--gold)}
+.contact p{color:#D9CCEB;max-width:420px}
+.info{list-style:none;margin-top:22px;display:grid;gap:12px}
+.info li{display:flex;gap:12px;align-items:center}
+.info a:hover{text-decoration:underline}
+.info b{font-weight:600;color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:22px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:.88rem;font-weight:600}
+input,select,textarea{font:inherit;font-weight:400;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--cream);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 3px rgba(142,92,245,.2)}
+textarea{resize:vertical;min-height:84px}
+form .btn{width:100%}
+.hint{font-size:.8rem;color:var(--muted);text-align:center}
+.row{display:grid;gap:14px}
+@media(min-width:560px){.row{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.contact{padding:56px}.contact-grid{grid-template-columns:1fr 1fr;align-items:center;gap:56px}}
+
+footer{padding:34px 0 96px;text-align:center;color:var(--muted);font-size:.9rem}
+footer b{color:var(--ink);font-family:'Fraunces',serif}
+
+/* floating wa */
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(18,140,74,.7)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+
+/* lightbox */
+dialog{border:0;background:transparent;max-width:min(94vw,760px);max-height:92vh;margin:auto;overflow:visible}
+dialog::backdrop{background:rgba(20,10,35,.86)}
+dialog img{max-height:84vh;width:auto;max-width:100%;border-radius:18px;margin:auto}
+dialog p{color:#fff;text-align:center;margin-top:10px;font-weight:500}
+dialog button{position:absolute;top:-14px;right:-6px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:1.3rem;cursor:pointer;color:var(--ink)}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="bln" viewBox="0 0 60 90">
+      <ellipse cx="30" cy="30" rx="24" ry="28" fill="currentColor"/>
+      <ellipse cx="21" cy="19" rx="6" ry="9" fill="#fff" opacity=".35" transform="rotate(20 21 19)"/>
+      <path d="M26 57l4 6 4-6z" fill="currentColor"/>
+      <path d="M30 63c-6 8 6 14 0 26" fill="none" stroke="#2A1B3D" stroke-opacity=".35" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Ahilyanagar Decorators, home">
+      <svg viewBox="0 0 60 90" aria-hidden="true"><use href="#bln" style="color:#FF5C8A"/></svg>
+      <span>Ahilyanagar Decorators<small>Party and Event Décor</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#work">Our work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-wa waLink" href="#" data-msg="Hello Ahilyanagar Decorators, I would like to know more about your décor services.">
+      <svg><use href="#wa"/></svg>WhatsApp
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Ahilyanagar, Maharashtra</span>
+      <h1>Celebrations that look like <em>you imagined</em> them.</h1>
+      <p class="lead">Birthday, balloon and theme décor, planned with you and set up at your home or venue in Ahilyanagar. Tell us the occasion, we bring the colour.</p>
+      <div class="cta">
+        <a class="btn btn-wa waLink" href="#" data-msg="Hello Ahilyanagar Decorators, I want to book décor for an event."><svg><use href="#wa"/></svg>Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="#work">See our work</a>
+      </div>
+      <p class="hero-note"><i></i>Message us your date and theme idea, we reply on WhatsApp.</p>
+    </div>
+
+    <div class="collage">
+      <span class="float f1" style="color:#FF5C8A"><svg viewBox="0 0 60 90"><use href="#bln"/></svg></span>
+      <span class="float f2" style="color:#2FB4EE"><svg viewBox="0 0 60 90"><use href="#bln"/></svg></span>
+      <span class="float f3" style="color:#F5B82E"><svg viewBox="0 0 60 90"><use href="#bln"/></svg></span>
+      <span class="float f4" style="color:#8E5CF5"><svg viewBox="0 0 60 90"><use href="#bln"/></svg></span>
+      <div class="arch"><img src="images/safari.webp" alt="Safari themed first birthday decoration with balloon arch, animal cutouts and light-up name letters" fetchpriority="high"></div>
+      <div class="disc"><img src="images/unicorn.webp" alt="Unicorn birthday balloon arch with gold letters"></div>
+      <div class="sticker">Birthday<br>Theme<br>Balloon</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div>
+    <span>Birthday Décor</span><span>Balloon Arches</span><span>Theme Backdrops</span><span>Neon Signs</span><span>Name Letters</span><span>Welcome Pillars</span>
+    <span>Birthday Décor</span><span>Balloon Arches</span><span>Theme Backdrops</span><span>Neon Signs</span><span>Name Letters</span><span>Welcome Pillars</span>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Our work</span>
+      <h2>Setups we are <em>proud</em> of</h2>
+      <p>A few recent celebrations. Tap any photo to see it bigger.</p>
+    </div>
+    <div class="gallery">
+      <button class="shot g1 rv" data-src="images/safari.webp" data-cap="Safari theme first birthday">
+        <img src="images/safari.webp" alt="Safari theme first birthday decoration" loading="lazy">
+        <span class="cap"><b>Safari first birthday</b>Animal cutouts, balloon arch, name letters</span>
+      </button>
+      <button class="shot g2 s-pillars rv" data-src="images/pillars.webp" data-cap="Balloon pillars and arch for a hall entrance">
+        <img src="images/pillars.webp" alt="Balloon pillars and arch in a hall" loading="lazy">
+        <span class="cap"><b>Balloon pillars</b>Hall and entrance styling</span>
+      </button>
+      <button class="shot g3 rv" data-src="images/unicorn.webp" data-cap="Unicorn birthday balloon arch">
+        <img src="images/unicorn.webp" alt="Unicorn birthday balloon arch with gold letters" loading="lazy">
+        <span class="cap"><b>Unicorn birthday</b>Pastel arch, gold letters</span>
+      </button>
+      <button class="shot g4 s-black rv" data-src="images/black-gold.webp" data-cap="Black and gold birthday backdrop with neon sign">
+        <img src="images/black-gold.webp" alt="Black and gold birthday backdrop with sequin wall and neon sign" loading="lazy">
+        <span class="cap"><b>Black and gold birthday</b>Sequin wall, neon sign, balloon garlands</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">What we do</span>
+      <h2>Décor for every <em>happy</em> occasion</h2>
+      <p>From a small home birthday to a full hall setup. Tell us the idea and the budget, we will shape it.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv"><span class="dot" style="background:var(--pink)">1</span><div><h3>Birthday Decoration</h3><p>Kids and adult birthdays with backdrops, balloons and a cake table that photographs well.</p></div></article>
+      <article class="card rv"><span class="dot" style="background:var(--purple)">2</span><div><h3>Balloon Arches and Pillars</h3><p>Garlands, arches, pillars and clusters in your choice of colours.</p></div></article>
+      <article class="card rv"><span class="dot" style="background:var(--sky)">3</span><div><h3>Theme Decoration</h3><p>Safari, unicorn, cartoon and more. Cutouts and props matched to the theme.</p></div></article>
+      <article class="card rv"><span class="dot" style="background:var(--gold);color:var(--ink)">4</span><div><h3>Neon Signs and Name Letters</h3><p>Light-up names, ages and "Happy Birthday" signs for the main backdrop.</p></div></article>
+      <article class="card rv"><span class="dot" style="background:var(--mint);color:var(--ink)">5</span><div><h3>Welcome and Entrance Décor</h3><p>Balloon pillars and entrance styling that set the mood as guests walk in.</p></div></article>
+      <article class="card rv"><span class="dot" style="background:var(--pink)">6</span><div><h3>Baby Shower, Naming and Anniversary</h3><p>Soft, elegant setups for family functions and surprise celebrations.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">How it works</span>
+      <h2>Three simple <em>steps</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>Message us</h3><p>Send the date, venue and theme idea on WhatsApp. Photos for reference are welcome.</p></div>
+      <div class="step rv"><h3>We plan the look</h3><p>We suggest colours, props and layout so you know what to expect before the day.</p></div>
+      <div class="step rv"><h3>We set it up</h3><p>Our team arrives, decorates and finishes before your guests do. You just enjoy.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow">Get in touch</span>
+          <h2>Planning something <em>special?</em></h2>
+          <p>Share the details and we will reply on WhatsApp.</p>
+          <ul class="info">
+            <li><b>Call</b> <a id="phoneLink" href="#"></a></li>
+            <li><b>WhatsApp</b> <a class="waLink" href="#" data-msg="Hello Ahilyanagar Decorators, I would like to know more about your décor services.">Chat with us</a></li>
+            <li><b>Location</b> <span>Ahilyanagar, Maharashtra</span></li>
+          </ul>
+        </div>
+        <form id="enq" novalidate>
+          <div class="row">
+            <label>Your name<input id="n" type="text" placeholder="Name" autocomplete="name" required></label>
+            <label>Occasion
+              <select id="t">
+                <option>Birthday</option>
+                <option>Kids theme party</option>
+                <option>Baby shower</option>
+                <option>Naming ceremony</option>
+                <option>Anniversary</option>
+                <option>Other</option>
+              </select>
+            </label>
+          </div>
+          <label>Event date<input id="d" type="date"></label>
+          <label>Theme or details<textarea id="m" placeholder="Theme, colours, venue, number of guests"></textarea></label>
+          <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg>Send on WhatsApp</button>
+          <p class="hint">This opens WhatsApp with your details filled in.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© <span id="yr"></span> <b>Ahilyanagar Decorators</b>, Ahilyanagar, Maharashtra</p>
+  </div>
+</footer>
+
+<a class="wa-float waLink" href="#" data-msg="Hello Ahilyanagar Decorators, I would like to know more about your décor services." aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <button type="button" id="lbx" aria-label="Close">×</button>
+  <img id="lbi" alt="">
+  <p id="lbc"></p>
+</dialog>
+
+<script>
+document.documentElement.classList.add('js');
+const CONFIG = { whatsapp: '918669787880', phoneLabel: '+91 86697 87880' };
+const BIZ = 'Ahilyanagar Decorators';
+const wa = t => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+
+document.querySelectorAll('.waLink').forEach(a => {
+  a.href = wa(a.dataset.msg || `Hello ${BIZ}`);
+  a.target = '_blank'; a.rel = 'noopener';
+});
+const ph = document.getElementById('phoneLink');
+ph.textContent = CONFIG.phoneLabel; ph.href = 'tel:+' + CONFIG.whatsapp;
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+document.getElementById('enq').addEventListener('submit', e => {
+  e.preventDefault();
+  const n = document.getElementById('n'), t = document.getElementById('t').value,
+        d = document.getElementById('d').value, m = document.getElementById('m').value.trim();
+  if (!n.value.trim()) { n.focus(); n.style.borderColor = '#e0245e'; return; }
+  n.style.borderColor = '';
+  const msg = `Hello ${BIZ},\nMy name is ${n.value.trim()}.\nOccasion: ${t}` + (d ? `\nDate: ${d}` : '') + (m ? `\nDetails: ${m}` : '');
+  window.open(wa(msg), '_blank', 'noopener');
+});
+
+const lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbc = document.getElementById('lbc');
+document.querySelectorAll('.shot').forEach(b => b.addEventListener('click', () => {
+  lbi.src = b.dataset.src; lbi.alt = b.dataset.cap; lbc.textContent = b.dataset.cap;
+  if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+}));
+document.getElementById('lbx').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => {
+  if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); }
+}), { threshold: .12 }) : null;
+document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+</script>
+</body>
+</html>
